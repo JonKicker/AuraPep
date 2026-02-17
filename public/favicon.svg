@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">AuraReta favicon</title>
+  <desc id="desc">Minimal mark derived from AuraReta logo</desc>
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="#020617" />
+  <path
+    d="M20 40c2.3 4.7 6.2 8 12 8s9.7-3.3 12-8M22 28c1.6-3.1 4.5-5.3 10-5.3S40.4 24.9 42 28"
+    fill="none"
+    stroke="url(#fg)"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>
+
